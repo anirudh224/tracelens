@@ -204,3 +204,5 @@ if __name__ == "__main__":
     print(f"Anomalous minutes: {len(report['anomalous_minutes'])}  {report['anomalous_minutes'][:3]}...")
     for i in report["issues"]:
         print(f"[{i['priority']}] {i['score']:>3}  {i['title']:<32} x{i['count']:<4} {','.join(i['services'])}")
+
+#---------------------------------------------------------------WORK IS PENDING .....
